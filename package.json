@@ -1,0 +1,23 @@
+{
+  "name": "stylo-migration",
+  "version": "1.0.0",
+  "description": "ETL script: Firestore → PostgreSQL for Stylo SaaS",
+  "scripts": {
+    "migrate": "ts-node src/migrate.ts",
+    "migrate:dry": "cross-env DRY_RUN=true ts-node src/migrate.ts",
+    "build": "tsc",
+    "start": "node dist/migrate.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "firebase-admin": "^12.2.0",
+    "pg": "^8.11.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.0",
+    "@types/pg": "^8.11.5",
+    "cross-env": "^7.0.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
